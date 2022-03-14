@@ -14,13 +14,12 @@
 
    > **Nota:** En una misma rama de feature, se pueden realizar commits asociados a diferentes tareas en GitHub, que tengan relación con la tarea             o funcionalidad mayor que conforma la propia rama.
 
-* **Ramas de hotfix:** Cuando se detecta un **bug en producción (master)** se podrá crear una rama “hotfix” a partir de dicha versión de master. En esta rama se solucionarán los bugs detectados, y una vez solventados, se procederá a integrar esta nueva versión con master y con develop. Este tipo de ramas se podrán crear cuando sea necesaria una rápida corrección de errores del sistema en producción, o en situaciones en las que sea necesario trabajar de manera más directa con la rama master, por ejemplo, para tratar bugs relacionados con el despliegue remoto del producto.
-  > **Nomenclatura**: "hotfix/VX.Y.Z" donde “X.Y.Z” es el nombre de la versión de master sobre la que queremos arreglar bugs.
-
 |    Representación gráfica de nuestra política de ramas                                                                                                                           |
 |     :---:                                                                                                                             |
 |            ![](https://github.com/park-inn-ispp/park-inn-frontend/blob/master/resources/Golden_Flow.png)  
 
+
+_Nota:_ Los Git Manager podrán realizar commits de configuración directamente a master para agilizar procesos.
 
 ## 2. Política de versionado
 La política de versionado que seguiremos en el proyecto será de tipo semántico, de manera que **cada versión de la rama master**, se etiquetará siguiendo la estructura **X.Y.Z**, donde:
@@ -52,8 +51,6 @@ Si a pesar de todo, una pull request origina conflictos, son los revisores los e
 Si se detectan bugs en la rama develop debido a la integración de varias funcionalidades, se podrán solventar directamente desde esta misma rama por la persona que los haya detectado. También podrán ser añadidos de manera directa sobre develop, pequeñas cuestiones de configuración, como por ejemplo, modificar el archivo readme.  Si se tratan de bugs mayores y específicos de una funcionalidad concreta, lo deberán solucionar los miembros que desarrollaron dicho incremento desde la rama de “feature” correspondiente, y posteriormente solicitar una pull request hacia develop.
  
 Para mergear la rama “develop” en “master”, se deberán solicitar pull requests, que deben ser aceptadas por 2 desarrolladores, uno que pertenezca al grupo 1, y otro que pertenezca el grupo 2.
-
-Con respecto a las ramas “hotfix”, cualquier miembro del equipo podrá crearlas e integrarlas con develop y master, pues se trata de un error en producción, y su resolución debe ser lo más rápida posible, sin necesidad de solicitar pull requests revisadas por pares.
 
 
 _Nota:_ Cambios triviales como la modificación del Readme, podrán ser realizados en cualquier rama por cualquier miembro del equipo.
