@@ -17,8 +17,10 @@
 * **Ramas de hotfix:** Cuando se detecta un **bug en producción (master)** se podrá crear una rama “hotfix” a partir de dicha versión de master. En esta rama se solucionarán los bugs detectados, y una vez solventados, se procederá a integrar esta nueva versión con master y con develop. Este tipo de ramas se podrán crear cuando sea necesaria una rápida corrección de errores del sistema en producción, o en situaciones en las que sea necesario trabajar de manera más directa con la rama master, por ejemplo, para tratar bugs relacionados con el despliegue remoto del producto.
   > **Nomenclatura**: "hotfix/VX.Y.Z" donde “X.Y.Z” es el nombre de la versión de master sobre la que queremos arreglar bugs.
 
+|    Representación gráfica de nuestra política de ramas                                                                                                                           |
+|     :---:                                                                                                                             |
+|            ![](https://github.com/park-inn-ispp/park-inn-frontend/blob/master/resources/Golden_Flow.png)  
 
-* **Ramas de equipo**: Se tratan de ramas de creación opcional, que pertenezcan a los diferentes equipos que colaboran en el proyecto. Podrán ser utilizadas para que cada grupo mantenga su propia versión estable del producto desarrollado. Se podrán usar para las defensas de los entregables, a modo de copia de seguridad por si hubiera algún problema en la rama master. La nomenclatura de estas ramas es libre, siempre y cuando se deje claro en su nombre el equipo al que pertenecen.
 
 ## 2. Política de versionado
 La política de versionado que seguiremos en el proyecto será de tipo semántico, de manera que **cada versión de la rama master**, se etiquetará siguiendo la estructura **X.Y.Z**, donde:
