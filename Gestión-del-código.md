@@ -31,12 +31,14 @@ La política de versionado que seguiremos en el proyecto será de tipo semántic
 Ambos grupos trabajarán sobre un único repositorio. Cada vez que se quieran integrar cambios o realizar merge de cada rama de “feature” a “develop”, los desarrolladores deberán solicitar una “pull request” mediante GitHub, que serán revisadas y aceptadas por una persona diferente a la que ha desarrollado el incremento correspondiente. Las revisiones de las pull requests se realizarán de la siguiente forma:
 
 * **Versátil**
+
 Juanjo a Carnero
 Carnero a Luismi
 Luismi a Juanjo
 
 
 * **Equipo de frontend:**
+
 Felix a Marchena
 Marchena a Fernando
 Fernando a Campu
