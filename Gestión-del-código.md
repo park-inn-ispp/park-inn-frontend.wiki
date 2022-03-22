@@ -30,19 +30,27 @@ La política de versionado que seguiremos en el proyecto será de tipo semántic
 ## 3. Permisos de los usuarios y política de mergeado
 Ambos grupos trabajarán sobre un único repositorio. Cada vez que se quieran integrar cambios o realizar merge de cada rama de “feature” a “develop”, los desarrolladores deberán solicitar una “pull request” mediante GitHub, que serán revisadas y aceptadas por una persona diferente a la que ha desarrollado el incremento correspondiente. Las revisiones de las pull requests se realizarán de la siguiente forma:
 
-* **Equipo de backend:**
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
+* **Versátil**
+Juanjo a Carnero
+Carnero a Luismi
+Luismi a Juanjo
+
 
 * **Equipo de frontend:**
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
-    * XX revisa a YY
+Felix a Marchena
+Marchena a Fernando
+Fernando a Campu
+Campu a Vicente 
+Vicente a Félix
+
+
+* **Equipo de backend:**
+Sergio a José Manuel
+José Manuel a Francisco
+Francisco a Manolo
+Manolo a Miguel
+Miguel a Ale
+Ale a Sergio
 
 Con motivo de que surjan los mínimos conflictos posibles en cada pull request , los desarrolladores deberán realizar merge de la última versión de develop en su rama de feature antes, arreglar los conflictos, subir los cambios y finalmente solicitar la pull request hacia develop. 
 
