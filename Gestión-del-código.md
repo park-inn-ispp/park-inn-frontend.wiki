@@ -39,20 +39,20 @@ Luismi a Juanjo
 
 * **Equipo de frontend:**
 
-Felix a Marchena
-Marchena a Fernando
-Fernando a Campu
-Campu a Vicente 
-Vicente a Félix
+* * Felix a Marchena
+* * Marchena a Fernando
+* * Fernando a Campu
+* * Campu a Vicente 
+* * Vicente a Félix
 
 
 * **Equipo de backend:**
-Sergio a José Manuel
-José Manuel a Francisco
-Francisco a Manolo
-Manolo a Miguel
-Miguel a Ale
-Ale a Sergio
+* * Sergio a José Manuel
+* * José Manuel a Francisco
+* * Francisco a Manolo
+* * Manolo a Miguel
+* * Miguel a Ale
+* * Ale a Sergio
 
 Con motivo de que surjan los mínimos conflictos posibles en cada pull request , los desarrolladores deberán realizar merge de la última versión de develop en su rama de feature antes, arreglar los conflictos, subir los cambios y finalmente solicitar la pull request hacia develop. 
 
